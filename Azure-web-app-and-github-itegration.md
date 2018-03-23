@@ -1,0 +1,24 @@
+# Welcome to the AzureWebAppGithubDemo 
+
+In  this wiki we would learn basics of CI-CD( continuous integration -continuous Deployment). Ideally whenever there is a code change ,a new build needs to be checked in and deployed to the webserver/application server  before its  reflected on production site. In traditional system it was a multistep  process where in
+
+* A developer first  changes the code
+* Developer pakages the  code ad does unit testing
+* developer checks in the code in a   repository
+* sytem admin picks up  the same and puts into development platform.
+* if testing passes in development then system admin promotes  the build deployment to QA
+*  Once it passed qs test and performance tests the deployment happens to preprod /UAT and then prod.
+
+> it seems like above process has lot of manual intervention.To overcome the same  CI/CD has been introduced.
+in this article we try to establish basics of CI/CD using github repository and Azure webapps.
+# what is covered?
+ 1. create a new repository in github
+ 1. clone it into local git repository
+   1.  create a basic version of index.html
+1.  checkin  the firt version of html to github
+1.  configure azure website to  pull the  index.html  version 1 from github and show in the production site
+1.  edit and checking  the second version of index.html to github
+1.  observe the CI-CD on azurw production website
+1.  checkin a wrong version of code and revert back the build in azure production website
+
+##  1. create a new repository in github
