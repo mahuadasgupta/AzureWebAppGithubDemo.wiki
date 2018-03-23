@@ -26,3 +26,20 @@ in this article we try to establish basics of CI/CD using github repository and 
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-newrepo.png)
 * create  the  repository with details 
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-reponame.png)
+* click on click
+ on setup in desktop.
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-setupdesktop.png)
+* click on clone
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/clone-repository.png)
+* open clone repository
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/githu-openclonerepository.png)
+* create a html document index.html with the content "this is first web page version_one"
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-creatingindex.html.png)
+* check in to github 
+*  add summary 
+* click commit to master
+* click on push t origin
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-checkin.png)
+
+
+
