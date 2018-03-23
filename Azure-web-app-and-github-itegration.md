@@ -22,3 +22,7 @@ in this article we try to establish basics of CI/CD using github repository and 
 1.  checkin a wrong version of code and revert back the build in azure production website
 
 ##  1. create a new repository in github
+*  Login to your github acount and click  a new repository to crate a new repo. Its assumed that you allready have a github acount. if not create it .
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-newrepo.png)
+* create  the  repository with details 
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-reponame.png)
