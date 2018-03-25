@@ -29,6 +29,7 @@ in this article we try to establish basics of CI/CD using github repository and 
 * click on click
  on setup in desktop.
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-setupdesktop.png)
+### clone it into local git repository
 * click on clone
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/clone-repository.png)
 * open clone repository
@@ -42,4 +43,15 @@ in this article we try to establish basics of CI/CD using github repository and 
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/github-checkin.png)
 
 
-
+###   configure azure website to  pull the  index.html 
+* Loginto azure
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azur-signin.png)
+*
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
+![]()
