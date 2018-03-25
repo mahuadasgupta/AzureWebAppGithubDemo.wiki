@@ -68,7 +68,13 @@ click on the website url and view the default page
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-accountsetting.png)
 * login to github
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-githublogin.png)
-* 
+* configure project for  Deployment 
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-selectproject.png)
+* click on Ok  it will show below screen. click on sync
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-deploymentoptionclickagain.png)
-![]()
-![]()
+* 
+ launch created site AzureWebAppGithubDemo.azurewebsites.net. it should show the the  first version of the site page
+
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-website-version1.png)
+* change index.html  with content as second version   checkin to github and refresh the website page
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-website2-second_version.png)
