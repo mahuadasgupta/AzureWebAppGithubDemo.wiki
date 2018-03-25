@@ -48,11 +48,27 @@ in this article we try to establish basics of CI/CD using github repository and 
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azur-signin.png)
 * create resource
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-window.png)
-
+* click on webapps
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-createwebappresource.png)
+* create webapps
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-createresourcepage.png)
-![]()
-![]()
-![]()
-![]()
+* chech all resources and click on the created app service
+  ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-allresource.png)
+
+click on overview
+
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-overviewurlclick.png)
+click on the website url and view the default page
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-appservicedetails.png)
+ ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-defaulturlpage.png)
+
+* configure required settings
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-configuredrequiredsettings.png)
+* set the github account
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-accountsetting.png)
+* login to github
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-githublogin.png)
+* 
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-deploymentoptionclickagain.png)
 ![]()
 ![]()
