@@ -46,9 +46,10 @@ in this article we try to establish basics of CI/CD using github repository and 
 ###   configure azure website to  pull the  index.html 
 * Loginto azure
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azur-signin.png)
-*
-![]()
-![]()
+* create resource
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-window.png)
+
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-createresourcepage.png)
 ![]()
 ![]()
 ![]()
