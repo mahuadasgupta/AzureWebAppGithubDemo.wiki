@@ -78,3 +78,14 @@ click on the website url and view the default page
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-website-version1.png)
 * change index.html  with content as second version   checkin to github and refresh the website page
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-website2-second_version.png)
+
+### How to  redeploy previous version
+*  in case a version deployed is wrong we can allways redeploy back  the old version on  the site
+lets assume  there was a 4th version deployed  on site  , latter it was decided  to fall back to 3rd version . how to do that 
+1.  click on  deployment option 
+1.  select the version and use redeploy ,
+1.  Verify  the website.
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step1.png)
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step12png)
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step3.png)
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step4.png)
