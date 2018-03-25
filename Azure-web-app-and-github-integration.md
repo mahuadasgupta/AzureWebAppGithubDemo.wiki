@@ -86,6 +86,6 @@ lets assume  there was a 4th version deployed  on site  , latter it was decided 
 1.  select the version and use redeploy ,
 1.  Verify  the website.
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step1.png)
-![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step12png)
+![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step2.png)
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step3.png)
 ![](https://github.com/mahuadasgupta/AzureWebAppGithubDemo/blob/master/Images/azure-redeployment-step4.png)
